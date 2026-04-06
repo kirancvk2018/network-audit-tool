@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Configuration Audit Tool</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Network Configuration Audit Tool</h1>
+            <p class="subtitle">Alcatel-Lucent Enterprise — Compliance Dashboard</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="device-section">
+            <h2>Network Devices</h2>
+            <div id="device-table-wrap">
+                <table id="device-table">
+                    <thead>
+                        <tr>
+                            <th>Hostname</th>
+                            <th>Type</th>
+                            <th>Model</th>
+                            <th>Location</th>
+                            <th>IP Address</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="device-tbody">
+                        <tr><td colspan="7" class="loading">Loading devices…</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="detail-section" class="hidden">
+            <div id="detail-header">
+                <h2 id="detail-title"></h2>
+                <button id="detail-close" onclick="closeDetail()">✕ Close</button>
+            </div>
+            <div id="detail-body"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Network Audit Tool — Mock Simulation for Enterprise Compliance</p>
+    </footer>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

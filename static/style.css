@@ -1,0 +1,349 @@
+/* ===== Reset & Base ===== */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #f0f2f5;
+    color: #1a1a2e;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== Header ===== */
+header {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    color: #fff;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.header-content h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.subtitle {
+    font-size: 0.85rem;
+    opacity: 0.75;
+    margin-top: 0.25rem;
+}
+
+/* ===== Main ===== */
+main {
+    flex: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+/* ===== Device Table Section ===== */
+#device-section h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #16213e;
+}
+
+#device-table-wrap {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+#device-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#device-table thead {
+    background: #16213e;
+    color: #fff;
+}
+
+#device-table th,
+#device-table td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    font-size: 0.875rem;
+    white-space: nowrap;
+}
+
+#device-table tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: background 0.15s;
+}
+
+#device-table tbody tr:hover {
+    background: #f7f8fc;
+}
+
+.loading {
+    text-align: center;
+    padding: 2rem !important;
+    color: #888;
+}
+
+/* ===== Status Badge ===== */
+.status-badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status-active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status-inactive {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* ===== Action Buttons ===== */
+.btn {
+    padding: 0.35rem 0.75rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.15s, transform 0.1s;
+    margin-right: 0.4rem;
+}
+
+.btn:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-config {
+    background: #0f3460;
+    color: #fff;
+}
+
+.btn-audit {
+    background: #e94560;
+    color: #fff;
+}
+
+/* ===== Detail Section ===== */
+#detail-section {
+    margin-top: 2rem;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+#detail-section.hidden {
+    display: none;
+}
+
+#detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background: #16213e;
+    color: #fff;
+}
+
+#detail-header h2 {
+    font-size: 1.1rem;
+}
+
+#detail-close {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: #fff;
+    padding: 0.3rem 0.75rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+#detail-close:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+#detail-body {
+    padding: 1.5rem;
+}
+
+/* ===== Config Display ===== */
+.config-block {
+    background: #1a1a2e;
+    color: #a5d6a7;
+    padding: 1.25rem;
+    border-radius: 6px;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.82rem;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    word-break: break-word;
+    overflow-x: auto;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+/* ===== Audit Results ===== */
+.audit-summary {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    flex-wrap: wrap;
+}
+
+.summary-card {
+    flex: 1;
+    min-width: 140px;
+    background: #f7f8fc;
+    border-radius: 6px;
+    padding: 1rem;
+    text-align: center;
+    border-left: 4px solid #16213e;
+}
+
+.summary-card .label {
+    font-size: 0.75rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.summary-card .value {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #16213e;
+    margin-top: 0.25rem;
+}
+
+.summary-card.issues .value {
+    color: #e94560;
+}
+
+.summary-card.pass {
+    border-left-color: #28a745;
+}
+
+.summary-card.pass .value {
+    color: #28a745;
+}
+
+.finding-card {
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.75rem;
+    border-left: 4px solid #ccc;
+    transition: box-shadow 0.15s;
+}
+
+.finding-card:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.finding-card.severity-high {
+    border-left-color: #e94560;
+    background: #fff5f5;
+}
+
+.finding-card.severity-medium {
+    border-left-color: #f0a500;
+    background: #fffaf0;
+}
+
+.finding-card.severity-low {
+    border-left-color: #17a2b8;
+    background: #f0faff;
+}
+
+.finding-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.finding-header .rule-name {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.severity-tag {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.severity-tag.high {
+    background: #e94560;
+    color: #fff;
+}
+
+.severity-tag.medium {
+    background: #f0a500;
+    color: #fff;
+}
+
+.severity-tag.low {
+    background: #17a2b8;
+    color: #fff;
+}
+
+.finding-issue {
+    font-size: 0.85rem;
+    color: #444;
+    margin-bottom: 0.5rem;
+}
+
+.finding-recommendation {
+    font-size: 0.82rem;
+    color: #0f3460;
+    padding: 0.5rem 0.75rem;
+    background: #eef2ff;
+    border-radius: 4px;
+}
+
+.finding-recommendation strong {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.no-issues {
+    text-align: center;
+    padding: 2rem;
+    color: #28a745;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* ===== Footer ===== */
+footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.75rem;
+    color: #888;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 2rem;
+}
